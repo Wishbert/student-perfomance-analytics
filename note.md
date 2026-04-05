@@ -1,0 +1,4 @@
+- Attendance has a linear relationship with the overall score
+- Assignment score also has a high linear correlation
+- midterm_score
+- final_exam_score
